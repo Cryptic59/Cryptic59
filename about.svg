@@ -1,0 +1,40 @@
+<svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1000" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="chartArea" x1="750" y1="60" x2="750" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="320" rx="16" fill="url(#cardBg)"/>
+
+  <text x="55" y="75" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">
+    I turn <tspan fill="#00F5D4">raw security logs</tspan> into
+  </text>
+  <text x="55" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">
+    <tspan fill="#38BDF8">actionable threat detections</tspan> that
+  </text>
+  <text x="55" y="145" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">
+    protect systems in real time.
+  </text>
+
+  <text x="55" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#CBD5E1">
+    Focused on Windows Event Log monitoring, SIEM triage, and Python security automation.
+  </text>
+  <text x="55" y="225" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">
+    Building detection tools mapped to MITRE ATT&amp;CK to catch brute-force and privilege escalation.
+  </text>
+
+  <line x1="650" y1="90" x2="930" y2="90" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <line x1="650" y1="150" x2="930" y2="150" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <line x1="650" y1="210" x2="930" y2="210" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <line x1="650" y1="270" x2="930" y2="270" stroke="#FFFFFF" stroke-opacity="0.07"/>
+
+  <path d="M 660 255 Q 720 245, 760 215 T 850 155 T 920 80 L 920 270 L 660 270 Z" fill="url(#chartArea)"/>
+  <path d="M 660 255 Q 720 245, 760 215 T 850 155 T 920 80" stroke="#00F5D4" stroke-width="3" fill="none"/>
+  <circle cx="920" cy="80" r="5" fill="#FFFFFF"/>
+</svg>
