@@ -1,23 +1,25 @@
 <svg width="600" height="45" viewBox="0 0 600 45" fill="none" xmlns="http://www.w3.org/2000/svg">
-   <style>
+  <style>
     .text {
       font-family: 'Fira Code', Consolas, Monaco, monospace;
       font-size: 18px;
       font-weight: 600;
       fill: #00F5D4;
     }
-    .line1 { animation: fade 12s infinite; opacity: 0; }
-    .line2 { animation: fade 12s infinite 3s; opacity: 0; }
-    .line3 { animation: fade 12s infinite 6s; opacity: 0; }
-    .line4 { animation: fade 12s infinite 9s; opacity: 0; }
+    .line1 { animation: fade 15s infinite; opacity: 0; }
+    .line2 { animation: fade 15s infinite 3s; opacity: 0; }
+    .line3 { animation: fade 15s infinite 6s; opacity: 0; }
+    .line4 { animation: fade 15s infinite 9s; opacity: 0; }
+    .line5 { animation: fade 15s infinite 12s; opacity: 0; }
     @keyframes fade {
       0%, 100% { opacity: 0; }
-      8%, 22% { opacity: 1; }
-      28% { opacity: 0; }
+      6%, 18% { opacity: 1; }
+      22% { opacity: 0; }
     }
   </style>
   <text x="300" y="28" text-anchor="middle" class="text line1">SOC Analyst | Microsoft Sentinel &amp; KQL</text>
   <text x="300" y="28" text-anchor="middle" class="text line2">Ethical Hacking &amp; Penetration Testing</text>
   <text x="300" y="28" text-anchor="middle" class="text line3">Digital Forensics &amp; Incident Response (DFIR)</text>
-  <text x="300" y="28" text-anchor="middle" class="text line4">Threat Hunting &amp; Security Automation</text>
+  <text x="300" y="28" text-anchor="middle" class="text line4">Data Analytics | SQL, Python &amp; Power BI</text>
+  <text x="300" y="28" text-anchor="middle" class="text line5">Threat Hunting &amp; Security Automation</text>
 </svg>
