@@ -1,0 +1,21 @@
+<svg width="600" height="45" viewBox="0 0 600 45" fill="none" xmlns="http://w3.org">
+  <style>
+    .text {
+      font-family: 'Fira Code', Consolas, Monaco, monospace;
+      font-size: 18px;
+      font-weight: 600;
+      fill: #00F5D4;
+    }
+    .line1 { animation: fade 9s infinite; opacity: 0; }
+    .line2 { animation: fade 9s infinite 3s; opacity: 0; }
+    .line3 { animation: fade 9s infinite 6s; opacity: 0; }
+    @keyframes fade {
+      0%, 100% { opacity: 0; }
+      10%, 28% { opacity: 1; }
+      35% { opacity: 0; }
+    }
+  </style>
+  <text x="300" y="28" text-anchor="middle" class="text line1">SOC Analyst | Microsoft Sentinel</text>
+  <text x="300" y="28" text-anchor="middle" class="text line2">Defender &amp; KQL Threat Hunter</text>
+  <text x="300" y="28" text-anchor="middle" class="text line3">VAPT &amp; Security Automation</text>
+</svg>
