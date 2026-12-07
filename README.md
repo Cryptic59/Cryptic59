@@ -13,7 +13,10 @@
 </div>
 
 
-### 💻 What I do
+### 💻 What I d
+| 🛡️ SOC & Threat Detection | ⚔️ Pentesting & DFIR | 📊 Data Analytics & BI |
+| :--- | :--- | :--- |
+| Monitoring Windows Event Logs, Microsoft Sentinel, KQL, and **Wireshark** packet traffic to detect anomalies. | Performing VAPT, **OWASP Top 10** web testing, and **OSINT** using **Burp Suite**, **Nmap**, and DFIR tools. | Cleaning, modeling, and visualizing data using **SQL**, **Python**, **Power BI**, and **Excel**. |
 
 | 🔍 Threat Detection & Monitoring | 🐍 Security Automation |
 | :--- | :--- |
