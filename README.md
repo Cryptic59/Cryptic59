@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./header.svg" alt="Cybersecurity Header" width="100%" />
   <br /><br />
-  <img src="https://demolab.com" alt="Typing SVG" /> 
+  <img src="./typing.svg" alt="Cybersecurity Roles" />
 </div>
 
 <br />
