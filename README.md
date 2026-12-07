@@ -12,7 +12,6 @@
   <img src="./about.svg" alt="About Me Card" width="100%" />
 </div>
 
-<br />
 
 ### 💻 What I do
 
