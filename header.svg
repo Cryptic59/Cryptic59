@@ -1,0 +1,33 @@
+<svg width="1000" height="260" viewBox="0 0 1000 260" fill="none" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#132238"/>
+      <stop offset="100%" stop-color="#0F3443"/>
+    </linearGradient>
+    <linearGradient id="lineGlow" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="260" rx="16" fill="url(#bg)"/>
+
+  <line x1="0" y1="180" x2="1000" y2="180" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="0" y1="215" x2="1000" y2="215" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+  <path d="M 40 210 Q 180 205, 280 185 T 520 165 T 760 135 T 960 115" stroke="url(#lineGlow)" stroke-width="3" fill="none"/>
+  <circle cx="150" cy="202" r="5" fill="#00F5D4"/>
+  <circle cx="340" cy="180" r="5" fill="#FFFFFF"/>
+  <circle cx="520" cy="165" r="5" fill="#00F5D4"/>
+  <circle cx="710" cy="142" r="5" fill="#FFFFFF"/>
+  <circle cx="890" cy="122" r="6" fill="#38BDF8"/>
+
+  <text x="500" y="95" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    Hi, I'm Cryptic59 🛡️
+  </text>
+  <text x="500" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#A5F3FC" letter-spacing="3" text-anchor="middle">
+    CYBERSECURITY  •  SOC ANALYST  •  THREAT DETECTION
+  </text>
+</svg>
